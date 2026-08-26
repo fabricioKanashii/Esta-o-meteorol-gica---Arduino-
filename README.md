@@ -173,24 +173,6 @@ estacao-meteorologica/
 └── README.md
 ```
 
-## Possíveis melhorias
-
-O projeto pode ser expandido para uma estação meteorológica mais avançada, adicionando:
-
-* RTC DS3231 para data e hora
-* Cartão SD para armazenamento histórico
-* Display LCD 20×4
-* Display OLED
-* Gráficos de temperatura e pressão
-* Sensor BME280
-* Previsão baseada na tendência barométrica
-* Registro diário de máximas e mínimas
-* Comunicação Wi-Fi
-* Dashboard web
-* MQTT
-* Integração com Home Assistant
-* Alimentação por bateria e painel solar
-
 ## Autor
 
 **Fabricio Kanashii**
